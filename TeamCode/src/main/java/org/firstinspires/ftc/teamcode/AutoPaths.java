@@ -79,3 +79,4 @@ public class AutoPaths {
         return Paths.curve(point11Start, point11Control1, point11).linear(point11Start, point11);
     }
 }
+
